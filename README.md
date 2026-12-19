@@ -5,8 +5,8 @@ Backend Developer (**Java / Spring Boot** & **Python**) focusing on **Applicatio
 I like building tested, containerized APIs and hardening them across the software lifecycle — from secure authentication and RBAC to automated testing, SAST, and cloud deployment.
 
 ### Currently Working On
-- 🚀 Resuming **[family-finance](https://github.com/ImG1029/family-finance)** — expanding core domain features, integrating **SAST (SonarCloud)** into CI/CD, and preparing deployment on **AWS**.
-- 🛡️ Deepening skills in **Application Security**, **OWASP Top 10 / API Security Top 10**, threat modeling, and defensive engineering.
+- Resuming **[family-finance](https://github.com/ImG1029/family-finance)** — expanding core domain features, integrating **SAST (SonarCloud)** into CI/CD, and preparing deployment on **AWS**.
+- Deepening skills in **Application Security**, **OWASP Top 10 / API Security Top 10**, threat modeling, and defensive engineering.
 
 ---
 
@@ -33,4 +33,4 @@ I like building tested, containerized APIs and hardening them across the softwar
 ---
 
 ### Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/geziel-silva)
+- [LinkedIn](https://www.linkedin.com/in/geziel-silva)
